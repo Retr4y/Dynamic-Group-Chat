@@ -1,0 +1,16 @@
+.npc-turns-settings textarea {
+    width: 100%;
+    min-height: 90px;
+    font-family: monospace;
+    font-size: 0.85em;
+}
+
+.npc-turns-settings .npc-turns-row {
+    margin: 6px 0;
+}
+
+.npc-turns-settings small {
+    opacity: 0.7;
+    display: block;
+    margin-top: 2px;
+}
